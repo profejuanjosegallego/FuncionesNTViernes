@@ -12,7 +12,3 @@ def crear_lista_estudiantes(cantidadEstudiantes):
         estudiante["esBecado"]=input("Tienes Beca?: ")
         estudiantes.append(estudiante)
     return estudiantes
-
-#Invocando la funcion
-resultado=crear_lista_estudiantes(2000)
-print(resultado)

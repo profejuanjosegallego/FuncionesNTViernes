@@ -1,0 +1,7 @@
+from funcionDos import crear_lista
+from funcionTres import calcular_promedio_listas
+from funcionCinco import calcular_nivel_represa
+
+lintaMediciones=crear_lista(20,0,800)
+promedioNivel=calcular_promedio_listas(lintaMediciones)
+nivelOperacion=calcular_nivel_represa(promedioNivel)
